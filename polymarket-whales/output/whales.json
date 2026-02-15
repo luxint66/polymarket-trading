@@ -1,0 +1,102 @@
+[
+  {
+    "address": "0xa61ef8773ec2e821962306ca87d4b57e39ff0abd",
+    "username": "risk-manager",
+    "x_username": "",
+    "volume": 524277602.9494233,
+    "pnl": 225172.03834791403,
+    "verified": false,
+    "added_at": "2026-02-14T12:03:39.610362",
+    "rank": "1"
+  },
+  {
+    "address": "0xe90bec87d9ef430f27f9dcfe72c34b76967d5da2",
+    "username": "gmanas",
+    "x_username": "",
+    "volume": 462763985.81131506,
+    "pnl": 3364813.52827406,
+    "verified": false,
+    "added_at": "2026-02-14T12:03:39.610384",
+    "rank": "2"
+  },
+  {
+    "address": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
+    "username": "ImJustKen",
+    "x_username": "Domahhhh",
+    "volume": 455865878.14759797,
+    "pnl": 2976200.054533915,
+    "verified": true,
+    "added_at": "2026-02-14T12:03:39.610388",
+    "rank": "3"
+  },
+  {
+    "address": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+    "username": "cigarettes",
+    "x_username": "friendlyping",
+    "volume": 454762279.7277985,
+    "pnl": 789924.9970269236,
+    "verified": false,
+    "added_at": "2026-02-14T12:03:39.610396",
+    "rank": "4"
+  },
+  {
+    "address": "0x2d27e4d20f3b8a2ee3bc861d9b83752f338676d8",
+    "username": "interstellaar",
+    "x_username": "PolytraderApp",
+    "volume": 402398940.6201798,
+    "pnl": 117660.8413400526,
+    "verified": false,
+    "added_at": "2026-02-14T12:03:39.610399",
+    "rank": "5"
+  },
+  {
+    "address": "0x9c667a1d1c1337c6dca9d93241d386e4ed346b66",
+    "username": "InfiniteCrypt0",
+    "x_username": "",
+    "volume": 398434273.1350702,
+    "pnl": 102101.53935865617,
+    "verified": false,
+    "added_at": "2026-02-14T12:03:39.610402",
+    "rank": "6"
+  },
+  {
+    "address": "0x9f47f1fcb1701bf9eaf31236ad39875e5d60af93",
+    "username": "TheGuru",
+    "x_username": "",
+    "volume": 398282431.47583526,
+    "pnl": 574038.6960166411,
+    "verified": false,
+    "added_at": "2026-02-14T12:03:39.610405",
+    "rank": "7"
+  },
+  {
+    "address": "0x24c8cf69a0e0a17eee21f69d29752bfa32e823e1",
+    "username": "debased",
+    "x_username": "debased_PM",
+    "volume": 389600294.2227311,
+    "pnl": 1232491.456484414,
+    "verified": false,
+    "added_at": "2026-02-14T12:03:39.610408",
+    "rank": "8"
+  },
+  {
+    "address": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+    "username": "swisstony",
+    "x_username": "",
+    "volume": 370152669.53961205,
+    "pnl": 3999193.4126343853,
+    "verified": false,
+    "added_at": "2026-02-14T12:03:39.610411",
+    "rank": "9"
+  },
+  {
+    "address": "0x6480542954b70a674a74bd1a6015dec362dc8dc5",
+    "username": "tripping",
+    "x_username": "",
+    "volume": 351772750.4494991,
+    "pnl": 64649.00980729563,
+    "verified": false,
+    "added_at": "2026-02-14T12:03:39.610413",
+    "rank": "10"
+  }
+]

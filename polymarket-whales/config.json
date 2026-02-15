@@ -1,0 +1,24 @@
+{
+  "whales": {
+    "topN": 10,
+    "volumeThreshold": 50000000,
+    "notifyOnLargeTrade": true,
+    "largeTradeThreshold": 100000
+  },
+  "api": {
+    "dataApi": "https://data-api.polymarket.com",
+    "clobApi": "https://clob.polymarket.com",
+    "gammaApi": "https://gamma-api.polymarket.com"
+  },
+  "monitoring": {
+    "intervalMinutes": 5,
+    "trackPositions": true,
+    "trackTrades": true,
+    "trackOrderBook": false
+  },
+  "output": {
+    "directory": "./output",
+    "saveDailySummary": true,
+    "saveTradeHistory": true
+  }
+}
